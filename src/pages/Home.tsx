@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom';
 import { SlidePreview } from '../components/SlidePreview';
+import { usePageTitle } from '../hooks/usePageTitle';
 import { presentations } from '../presentations';
 
 export function Home() {
+  usePageTitle();
+
   return (
     <main className="home">
       <header className="home-header">
